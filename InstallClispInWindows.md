@@ -1,4 +1,4 @@
-# CLISP Docker Setup Guide (A → Z)
+# CLISP Docker Setup Guide (Windows)
 
 ## 1. Install Docker
 
@@ -8,6 +8,14 @@
 **After installation:**
 - Open Docker Desktop
 - Wait until status shows: **Running**
+
+**Update WSL (if prompted):**
+If Docker asks to update WSL, run this command in PowerShell or CMD:
+
+```bash
+wsl --update
+```
+Then restart your computer if required.
 
 **Verify:**
 ```bash
@@ -47,6 +55,7 @@ cd C:\Users\username\Desktop\lisp-project
 
 ```bash
 docker run -it --rm -v "%cd%":/usr/src/app -w /usr/src/app clfoundation/clisp clisp hello.lisp
+
 ```
 
 **Output:**
